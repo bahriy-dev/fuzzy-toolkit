@@ -11,8 +11,9 @@ import de from '../dist/esm/lang/de.js';
 import es from '../dist/esm/lang/es.js';
 import it from '../dist/esm/lang/it.js';
 import nl from '../dist/esm/lang/nl.js';
+import tr from '../dist/esm/lang/tr.js';
 
-const PACKS = { es, de, it, nl };
+const PACKS = { es, de, it, nl, tr };
 
 const VERSION = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')).version;
 const PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
@@ -52,7 +53,7 @@ const OPTIONS = {
   exactNumbers: { type: 'boolean', description: 'Never match texts whose numbers differ ("10 Main St" / "11 Main St", "Apollo 11" / "Apollo 13", dates). Use it for addresses, models, invoices. Default false.' },
   languages: {
     type: 'array',
-    items: { type: 'string', enum: ['en', 'fr', 'es', 'de', 'it', 'nl'] },
+    items: { type: 'string', enum: ['en', 'fr', 'es', 'de', 'it', 'nl', 'tr'] },
     description: 'Languages for numbers written in words, articles and sounds. Default ["en", "fr"].',
   },
 };

@@ -1,5 +1,5 @@
 ---
-title: "Languages and presets: Spanish, German, Italian, Dutch and your own"
+title: "Languages and presets: Spanish, German, Italian, Dutch, Turkish and your own"
 description: "Numbers in words, articles, stop words and sounds-alike rules per language, ready-made presets for song titles or search, and how to write and test your own pack."
 ---
 
@@ -28,6 +28,7 @@ compare('bamos', 'Vamos', { languages: [es], phonetic: true })
 | Spanish | `fuzzy-toolkit/lang/es` | `treinta y dos`, `veintiuno`, `segunda` → `2º` | b/v, c/s/z, silent h, ll/y |
 | German | `fuzzy-toolkit/lang/de` | `einundzwanzig`, `dreißig`, `zweite` | ue/ü, v/f, w/v, z/ts, ei/ai/ey |
 | Italian | `fuzzy-toolkit/lang/it` | `ventitré`, `quarantotto`, `seconda` → `2º` | c/ch/k, gli/li, gn, z/ts |
+| Turkish | `fuzzy-toolkit/lang/tr` | `yirmi bir`, `kırk üç`, `ikinci` | final b/p, d/t |
 | Dutch | `fuzzy-toolkit/lang/nl` | `eenentwintig`, `een en twintig`, `tweede` | ij/ei, au/ou, v/f, z/s, ch/g, final d/t |
 
 Community packs for other languages are published on npm as
@@ -143,7 +144,7 @@ punctuation turned into spaces. Write `dieciseis`, not `dieciséis`.
 | `phonetic` | `[RegExp, replacement]` rules, applied in order to each word with `phonetic: true`. |
 
 `defineLanguage()` checks the pack and explains what is wrong. The built-in
-packs are good examples: `fuzzy-toolkit/lang/en`, `/fr`, `/es`, `/de`, `/it` and `/nl`
+packs are good examples: `fuzzy-toolkit/lang/en`, `/fr`, `/es`, `/de`, `/it`, `/nl` and `/tr`
 ([source](https://github.com/Tfoucher5/fuzzy-toolkit/tree/master/src/lang)).
 
 ## Testing your pack

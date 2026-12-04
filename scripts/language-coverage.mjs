@@ -10,6 +10,7 @@ import es from '../dist/esm/lang/es.js';
 import fr from '../dist/esm/lang/fr.js';
 import it from '../dist/esm/lang/it.js';
 import nl from '../dist/esm/lang/nl.js';
+import tr from '../dist/esm/lang/tr.js';
 
 /** Inputs for each feature below, in each language. */
 export const NUMBER_CASES = {
@@ -18,12 +19,13 @@ export const NUMBER_CASES = {
   es: ['diecisiete', 'cuarenta y cinco', 'cien', 'trescientos cuarenta y dos', 'mil', 'dos mil veinticinco', 'segundo', 'vigésimo primero'],
   de: ['siebzehn', 'fünfundvierzig', 'hundert', 'dreihundertzweiundvierzig', 'tausend', 'zweitausendfünfundzwanzig', 'zweite', 'einundzwanzigste'],
   it: ['diciassette', 'quarantacinque', 'cento', 'trecentoquarantadue', 'mille', 'duemilaventicinque', 'secondo', 'ventunesimo'],
+  tr: ['on yedi', 'kırk beş', 'yüz', 'üç yüz kırk iki', 'bin', 'iki bin yirmi beş', 'ikinci', 'yirmi birinci'],
   nl: ['zeventien', 'vijfenveertig', 'honderd', 'driehonderdtweeënveertig', 'duizend', 'tweeduizendvijfentwintig', 'tweede', 'eenentwintigste'],
 };
 const EXPECTED = ['17', '45', '100', '342', '1000', '2025', '2', '21'];
 export const FEATURES = ['0 to 19', '20 to 99', '100', '101 to 999', 'thousands', 'years (2025)', 'ordinals (2nd)', 'ordinals (21st)'];
 
-const PACKS = { en, fr, es, de, it, nl };
+const PACKS = { en, fr, es, de, it, nl, tr };
 
 /** True when the words became the expected number (an ordinal mark like 2nd or 2º is fine). */
 function reads(pack, input, expected) {

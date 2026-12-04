@@ -93,6 +93,7 @@
       "lang/de": ["dist/esm/lang/de.d.ts"],
       "lang/it": ["dist/esm/lang/it.d.ts"],
       "lang/nl": ["dist/esm/lang/nl.d.ts"],
+      "lang/tr": ["dist/esm/lang/tr.d.ts"],
       "testing": ["dist/esm/testing.d.ts"]
     }
   },
@@ -239,6 +240,16 @@
       "require": {
         "types": "./dist/cjs/lang/nl.d.ts",
         "default": "./dist/cjs/lang/nl.js"
+      }
+    },
+    "./lang/tr": {
+      "import": {
+        "types": "./dist/esm/lang/tr.d.ts",
+        "default": "./dist/esm/lang/tr.js"
+      },
+      "require": {
+        "types": "./dist/cjs/lang/tr.d.ts",
+        "default": "./dist/cjs/lang/tr.js"
       }
     },
     "./testing": {

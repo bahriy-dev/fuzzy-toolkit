@@ -238,7 +238,7 @@ test('cli: --version, unknown preset or language, search hint', () => {
   assert.doesNotMatch(r.stderr, /cli\.mjs|imported from/);
   r = runAll(['compare', 'a', 'b', '--lang', 'nope']);
   assert.equal(r.status, 1);
-  assert.match(r.stderr, /unknown language "nope"\. Built-in: en, fr, es, de, it, nl;/);
+  assert.match(r.stderr, /unknown language "nope"\. Built-in: en, fr, es, de, it, nl, tr;/);
 
   const dir = mkdtempSync(joinPath(tmpdir(), 'fuzzy-toolkit-'));
   const songs = joinPath(dir, 'songs.csv');

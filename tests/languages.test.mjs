@@ -7,6 +7,7 @@ import de from '../dist/esm/lang/de.js';
 import es from '../dist/esm/lang/es.js';
 import it from '../dist/esm/lang/it.js';
 import nl from '../dist/esm/lang/nl.js';
+import tr from '../dist/esm/lang/tr.js';
 import { assertLanguage } from '../dist/esm/testing.js';
 
 /** [input, normalized] with the pack, pairs that must sound alike and pairs that must not. */
@@ -44,6 +45,14 @@ const PACKS = {
     stopwords: [['La Vita è Bella', 'vita bella'], ['Nel blu dipinto di blu', 'blu dipinto blu']],
     sounds: [['kiesa', 'chiesa'], ['pitsa', 'pizza'], ['familia', 'famiglia'], ['latsio', 'Lazio']],
     distinct: [['pane', 'cane'], ['sole', 'sale']],
+  },
+  tr: {
+    pack: tr,
+    numbers: [['sıfır', '0'], ['on yedi', '17'], ['yirmi bir', '21'], ['KIRK ÜÇ', '43'], ['altmış altı', '66'], ['doksan dokuz', '99'], ['üçüncü kat', '3 kat']],
+    articles: [['Bir Yaz Gecesi', 'yaz gecesi']],
+    stopwords: [['Leyla ile Mecnun', 'leyla mecnun']],
+    sounds: [['kitab', 'kitap']],
+    distinct: [['kitap', 'kalem']],
   },
   nl: {
     pack: nl,
@@ -88,5 +97,6 @@ test('cli: --lang es, de, it and nl load the packs', async () => {
   assert.equal(score(['treinta y dos', '32', '--lang', 'es']), 100);
   assert.equal(score(['einundzwanzig', '21', '--lang', 'de']), 100);
   assert.equal(score(['ventitre', '23', '--lang', 'it,en']), 100);
+  assert.equal(score(['yirmi bir', '21', '--lang', 'tr']), 100);
   assert.equal(score(['eenentwintig', '21', '--lang', 'nl']), 100);
 });

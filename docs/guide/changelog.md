@@ -16,6 +16,8 @@ The project follows **semantic versioning**:
 
 ## Unreleased
 
+- Add an opt-in Turkish language pack. Import `fuzzy-toolkit/lang/tr` or pass `--lang tr` to match cardinal numbers from 0 to 99 and common ordinals.
+
 ---
 
 ## v2.11.0
