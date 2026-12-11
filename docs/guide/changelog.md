@@ -16,6 +16,10 @@ The project follows **semantic versioning**:
 
 ## Unreleased
 
+### Tests
+
+- CI now runs the browser bundle in Vercel Edge Runtime, covering an edge environment without Node.js APIs.
+
 ---
 
 ## v2.11.0
